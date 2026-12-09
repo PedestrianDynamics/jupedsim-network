@@ -175,6 +175,29 @@ table, for example [1, Eq. 67.3, p. 2174].
     Institute of Standards and Technology, Gaithersburg, MD, June 2005.
     Appendix L, "Computer Simulation Input Files", pp. L-1 to L-6, gives
     the input of buildingEXODUS and Simulex.
+40. <a id="ref-40"></a>C. F. Daganzo, "The cell transmission model: a
+    dynamic representation of highway traffic consistent with the
+    hydrodynamic theory", *Transportation Research Part B* 28(4),
+    269–287, 1994.
+    [doi:10.1016/0191-2615(94)90002-7](https://doi.org/10.1016/0191-2615(94)90002-7)
+41. <a id="ref-41"></a>I. Yperman, S. Logghe and B. Immers, "The link
+    transmission model: an efficient implementation of the kinematic
+    wave theory in traffic networks", *Proceedings of the 10th EWGT
+    Meeting*, Poznan, 2005, pp. 122–127.
+42. <a id="ref-42"></a>F. S. Hänseler, M. Bierlaire, B. Farooq and
+    T. Mühlematter, "A macroscopic loading model for time-varying
+    pedestrian flows in public walking areas", *Transportation Research
+    Part B* 69, 60–80, 2014.
+    [doi:10.1016/j.trb.2014.08.003](https://doi.org/10.1016/j.trb.2014.08.003)
+43. <a id="ref-43"></a>G. Flötteröd and G. Lämmel, "Bidirectional
+    pedestrian fundamental diagram", *Transportation Research Part B*
+    71, 194–212, 2015.
+    [doi:10.1016/j.trb.2014.11.001](https://doi.org/10.1016/j.trb.2014.11.001)
+44. <a id="ref-44"></a>W. Mai, *PedNStream: Pedestrian Network Flow
+    Simulator*, version 1.0.0-alpha, software based on the link
+    transmission model.
+    [github.com/WaimenMak/PedNStream](https://github.com/WaimenMak/PedNStream),
+    accessed 9 December 2026.
 
 ## SFPE Handbook editions
 

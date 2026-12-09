@@ -233,6 +233,15 @@ simulation.
   agents are taken to stand at the constriction, and a long queue
   doesn't add walking distance. Splitting large spaces into several
   nodes helps.
+- **Freed space reaches upstream at once.** Space that agents free in
+  a node is available to the nodes upstream in the same step (except
+  space freed through a two-way connection in counterflow), so a queue
+  starts to dissolve without the delay of a backward wave.
+  Kinematic-wave network models resolve that delay: the cell
+  transmission model {{< cite 40 >}} and the link transmission model
+  {{< cite 41 >}}, applied to pedestrians in {{< cite 42 "" 44 "" >}};
+  Flötteröd and Lämmel derive a bidirectional pedestrian fundamental
+  diagram {{< cite 43 >}}.
 - **One length per link.** The walking distance to a door doesn't
   depend on where in the room an agent starts, apart from the sampled
   `start_distance`. Both directions of a connection use the same
